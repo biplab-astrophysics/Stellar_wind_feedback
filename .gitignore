@@ -1,0 +1,6 @@
+*
+!.gitignore
+!*.c
+!*.h
+!f_kin_fraction.dat
+!local_make

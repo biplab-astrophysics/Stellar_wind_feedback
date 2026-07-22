@@ -1,0 +1,4 @@
+HEADERS += sink_deposit.h
+OBJ += sink_deposit.o
+OBJ += sink_vector_weight.o
+OBJ += psi_deposit.o
